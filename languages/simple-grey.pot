@@ -2,17 +2,17 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Simple Grey 2.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/simple-grey\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-06-30T21:49:13+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.13.0-alpha\n"
+"POT-Creation-Date: 2026-12-17T20:34:55+00:00\n"
+"Project-Id-Version: Simple Grey 2.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/simple-grey\n"
 "X-Domain: simple-grey\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
 #: style.css:2
@@ -78,22 +78,22 @@ msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
 msgstr[0] ""
 msgstr[1] ""
 
-#: comments.php:41
-#: comments.php:61
-msgid "Comment navigation"
-msgstr ""
-
 #: comments.php:42
 #: comments.php:62
-msgid "&larr; Older Comments"
+msgid "Comment navigation"
 msgstr ""
 
 #: comments.php:43
 #: comments.php:63
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:44
+#: comments.php:64
 msgid "Newer Comments &rarr;"
 msgstr ""
 
-#: comments.php:73
+#: comments.php:74
 msgid "Comments are closed."
 msgstr ""
 
@@ -421,4 +421,104 @@ msgstr ""
 
 #: searchform.php:15
 msgid "Enter keyword(s)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 100"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 200"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 300"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 400"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 500"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 600"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 700"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 800"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gray 900"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Red"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gold"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Font"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sans Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
 msgstr ""

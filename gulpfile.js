@@ -13,7 +13,7 @@ var rtlcss = require('gulp-rtlcss');
 
 const plugins = [
   autoprefixer(),
-  cssnano({ discardComments: { removeAll: true, discardEmpty: true } })
+  cssnano({ options: { discardComments: { removeAll: true } } })
 ];
 
 // compile and minify SCSS to CSS
