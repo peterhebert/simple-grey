@@ -94,6 +94,9 @@ More information about this theme is available on my website: [Simple Grey](http
 
 ## Changelog
 
+2.0.1
+* tested with WordPress 7.2
+
 2.0.0
 * Changes to meet new WordPress standards for the `accessibility-ready` tag. See: [blog post](https://make.wordpress.org/accessibility/2026/05/06/accessibility-ready-requirements-updated/) and new [Guidelines](https://wpaccessibility.org/docs/topics/theme-guidelines/).
 * fixed skip link
