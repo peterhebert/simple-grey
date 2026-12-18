@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T20:34:55+00:00\n"
+"POT-Creation-Date: 2026-12-18T17:27:22+00:00\n"
 "Project-Id-Version: Simple Grey 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/simple-grey\n"
 "X-Domain: simple-grey\n"
@@ -40,17 +40,6 @@ msgstr ""
 msgid "https://peterhebert.com/"
 msgstr ""
 
-#: 404.php:10
-#: archive.php:12
-#: feature-page.php:13
-#: maintenance.php:21
-#: p-single-column-narrow.php:13
-#: page.php:15
-#: search.php:10
-#: single.php:10
-msgid "Main Content"
-msgstr ""
-
 #: 404.php:14
 msgid "Oops! That page can’t be found."
 msgstr ""
@@ -78,34 +67,31 @@ msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
 msgstr[0] ""
 msgstr[1] ""
 
+#: comments.php:41
+msgid "Comment pages, top"
+msgstr ""
+
 #: comments.php:42
-#: comments.php:62
-msgid "Comment navigation"
+#: comments.php:61
+msgid "Older Comments"
 msgstr ""
 
 #: comments.php:43
-#: comments.php:63
-msgid "&larr; Older Comments"
+#: comments.php:62
+msgid "Newer Comments"
 msgstr ""
 
-#: comments.php:44
-#: comments.php:64
-msgid "Newer Comments &rarr;"
+#: comments.php:60
+msgid "Comment pages, bottom"
 msgstr ""
 
-#: comments.php:74
+#: comments.php:72
 msgid "Comments are closed."
 msgstr ""
 
 #. Template Name of the theme
 #: feature-page.php:3
 msgid "Feature Page"
-msgstr ""
-
-#: footer.php:21
-#: functions.php:49
-#: inc/customizer.php:266
-msgid "Footer"
 msgstr ""
 
 #: footer.php:40
@@ -126,25 +112,21 @@ msgid "Secondary"
 msgstr ""
 
 #: functions.php:38
+#: sidebar-featured.php:12
 msgid "Featured"
+msgstr ""
+
+#: functions.php:49
+#: inc/customizer.php:266
+msgid "Footer"
 msgstr ""
 
 #: header.php:26
 msgid "Skip to main content"
 msgstr ""
 
-#: header.php:27
-#: inc/customizer.php:99
-msgid "Header"
-msgstr ""
-
 #: header.php:66
 msgid "Menu"
-msgstr ""
-
-#: home.php:16
-#: index.php:16
-msgid "Content"
 msgstr ""
 
 #: home.php:20
@@ -179,6 +161,10 @@ msgstr ""
 
 #: inc/customizer.php:94
 msgid "Navigation style applied to the primary menu."
+msgstr ""
+
+#: inc/customizer.php:99
+msgid "Header"
 msgstr ""
 
 #: inc/customizer.php:115
@@ -249,13 +235,13 @@ msgstr ""
 msgid "Show WordPress and Theme Credits"
 msgstr ""
 
-#: inc/extras.php:103
+#: inc/extras.php:106
 msgid "Read More"
 msgstr ""
 
 #: inc/forms-commenting.php:29
 #: inc/forms-commenting.php:78
-#: searchform.php:12
+#: searchform.php:13
 msgid "(required)"
 msgstr ""
 
@@ -264,11 +250,8 @@ msgid "(optional)"
 msgstr ""
 
 #: inc/menu.php:16
-msgid "Primary"
-msgstr ""
-
 #: inc/menu.php:35
-msgid "Primary navigation"
+msgid "Primary"
 msgstr ""
 
 #. translators: category name.
@@ -355,6 +338,11 @@ msgstr ""
 msgid "Single Column Narrow"
 msgstr ""
 
+#: partials/content-aside.php:12
+#: partials/content-single.php:18
+msgid "View full-size image"
+msgstr ""
+
 #: partials/content-aside.php:21
 #: partials/content-gallery.php:19
 #: partials/content-page.php:25
@@ -390,7 +378,7 @@ msgstr ""
 #. translators: %s: Name of current post
 #: partials/content.php:33
 #, php-format
-msgid "Continue reading &ldquo;%s&rdquo; <span class=\"meta-nav\">&rarr;</span>"
+msgid "Continue reading &ldquo;%s&rdquo; <span class=\"meta-nav\" aria-hidden=\"true\">&rarr;</span>"
 msgstr ""
 
 #: partials/footer-entry-meta.php:19
@@ -405,22 +393,30 @@ msgstr ""
 msgid "% Comments"
 msgstr ""
 
+#: post-navigation.php:13
+msgid "Adjacent posts"
+msgstr ""
+
 #: post-navigation.php:14
 msgid "Post navigation"
 msgstr ""
 
 #. translators: search terms entered.
-#: search.php:18
+#: search.php:16
 #, php-format
 msgid "Search Results for: %s"
 msgstr ""
 
-#: searchform.php:11
+#: searchform.php:12
 msgid "Search for"
 msgstr ""
 
-#: searchform.php:15
+#: searchform.php:16
 msgid "Enter keyword(s)"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search"
 msgstr ""
 
 #: theme.json

@@ -28,8 +28,6 @@
 		return;
 	}
 
-	menu.setAttribute( 'aria-expanded', 'false' );
-
 	if ( -1 === menu.className.indexOf( 'nav-menu' ) ) {
 		menu.className += ' nav-menu';
 	}
@@ -38,11 +36,9 @@
 		if ( -1 !== container.className.indexOf( 'toggled' ) ) {
 			container.className = container.className.replace( ' toggled', '' );
 			button.setAttribute( 'aria-expanded', 'false' );
-			menu.setAttribute( 'aria-expanded', 'false' );
 		} else {
 			container.className += ' toggled';
 			button.setAttribute( 'aria-expanded', 'true' );
-			menu.setAttribute( 'aria-expanded', 'true' );
 		}
 	};
 
@@ -83,26 +79,52 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Close open menus when pressing the Escape key (Accessibility best practice)
+    // Close open menus when pressing the Escape key, and return focus to
+    // the toggle of the sub-menu that contained focus.
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-            closeAllSubMenus();
+        if (e.key !== 'Escape') {
+            return;
+        }
+        const openSubMenu = document.activeElement && document.activeElement.closest('.sub-menu.is-open');
+        let returnTo = null;
+        if (openSubMenu) {
+            returnTo = document.querySelector('.disclosure-toggle[aria-controls="' + openSubMenu.id + '"]');
+        }
+        closeAllSubMenus();
+        if (returnTo) {
+            returnTo.focus();
         }
     });
 
+    // Close a sub-menu when keyboard focus moves out of its menu item, so an
+    // open sub-menu never covers the content that receives focus next.
+    toggles.forEach(toggle => {
+        const item = toggle.closest('.menu-item-has-children');
+        if (!item) return;
+
+        item.addEventListener('focusout', (e) => {
+            if (e.relatedTarget && item.contains(e.relatedTarget)) {
+                return;
+            }
+            closeSubMenu(toggle);
+        });
+    });
+
+    // Collapse one sub-menu.
+    function closeSubMenu(toggle) {
+        const subMenu = document.getElementById(toggle.getAttribute('aria-controls'));
+
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.classList.remove('is-open');
+
+        if (subMenu) {
+            subMenu.setAttribute('aria-hidden', 'true');
+            subMenu.classList.remove('is-open');
+        }
+    }
+
     // Helper function to reset all menus to a collapsed state
     function closeAllSubMenus() {
-        toggles.forEach(toggle => {
-            const subMenuId = toggle.getAttribute('aria-controls');
-            const subMenu = document.getElementById(subMenuId);
-
-            toggle.setAttribute('aria-expanded', 'false');
-            toggle.classList.remove('is-open');
-            
-            if (subMenu) {
-                subMenu.setAttribute('aria-hidden', 'true');
-                subMenu.classList.remove('is-open');
-            }
-        });
+        toggles.forEach(closeSubMenu);
     }
 });

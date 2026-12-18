@@ -62,7 +62,6 @@ The following plugins are quite useful in conjunction with this theme:
 - [Widget CSS Classes](https://en-ca.wordpress.org/plugins/widget-css-classes/) - allows you to apply CSS classes to any widget. For example:
     - by applying the class 'icons' to widgets in the footer, the theme will allow you to style social media icons to match the footer (dark grey instead of the blue link color).
     - by applying the class 'columns' to widgets in the Featured widget area, you can have your widgets be in columns, instead of full width.
-- [Display Widgets](https://wordpress.org/plugins/display-widgets/) - allows you to choose which posts or pages your widgets are displayed on.
 - [Custom Query Shortcode](https://wordpress.org/plugins/custom-query-shortcode/) - provides a shortcode for using custom queries in your page or post. Simple Grey includes support for using shortcodes within Widgets, so you could use this to generate complex layouts or featured content areas, slideshows, etc.
 
 
@@ -96,6 +95,21 @@ More information about this theme is available on my website: [Simple Grey](http
 
 2.0.1
 * tested with WordPress 7.2
+* rewrote accessibility.txt to follow the [accessibility.txt standard](https://wpaccessibility.org/docs/topics/documenting-accessibility/accessibility-txt/).
+* added copyright notice to style.css and LICENSE.txt.
+* removed recommendation of the Display Widgets plugin, which was closed on wordpress.org.
+* accessibility fixes for the updated accessibility-ready requirements:
+    * landmark names no longer repeat the landmark type; featured sidebar is now a named `aside`.
+    * one H1 on every view: added H1 to the blog home and search pages, removed H1s from comment navigation and gallery posts in lists.
+    * search form label is now associated with its input.
+    * "Read More" links include the post title for screen readers.
+    * links in text are underlined.
+    * focus outlines in the header and menu meet 3:1 contrast; form fields have a 3:1 border.
+    * drop-down sub-menus close when focus leaves them, and Escape returns focus to the toggle.
+    * 404 page archives use a list instead of a drop-down that navigated on change.
+    * decorative arrows are hidden from screen readers; featured image links have accessible names.
+    * search results now use posts pagination.
+* removed unused legacy disclosure menu script and styles (`js/disclosure.js`, `scss/module/_disclosure.scss`, `scss/module/_disclosure-wp.scss`).
 
 2.0.0
 * Changes to meet new WordPress standards for the `accessibility-ready` tag. See: [blog post](https://make.wordpress.org/accessibility/2026/05/06/accessibility-ready-requirements-updated/) and new [Guidelines](https://wpaccessibility.org/docs/topics/theme-guidelines/).

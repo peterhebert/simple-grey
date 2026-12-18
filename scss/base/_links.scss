@@ -23,3 +23,23 @@ a {
         color: $col-link-active
     }
 }
+
+// Underline links in blocks of text, so they are not identified by color alone.
+// The underline is removed on hover and focus as a non-color state change.
+.entry-content,
+.entry-summary,
+.comment-content,
+.archive-description,
+.textwidget,
+.footer-text,
+.page-content p,
+.widget p {
+    a:not(.wp-block-button__link):not(.wp-element-button) {
+        text-decoration: underline;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: none;
+        }
+    }
+}

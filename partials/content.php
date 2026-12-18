@@ -13,7 +13,7 @@
 	</header><!-- .entry-header -->
 	<?php if ( has_post_thumbnail() ) : ?>
 	<div class="post-thumbnail">
-		<a href="<?php the_permalink(); ?>" rel="bookmark"><?php the_post_thumbnail( 'medium' ); ?></a>
+		<a href="<?php the_permalink(); ?>" aria-hidden="true" tabindex="-1"><?php the_post_thumbnail( 'medium' ); ?></a>
 	</div><!-- .post-thumbnail -->
 	<?php endif; ?>
 
@@ -30,7 +30,7 @@
 			the_content(
 				sprintf(
 					/* translators: %s: Name of current post */
-					wp_kses( __( 'Continue reading &ldquo;%s&rdquo; <span class="meta-nav">&rarr;</span>', 'simple-grey' ), simple_grey_basic_allowed_html() ),
+					wp_kses( __( 'Continue reading &ldquo;%s&rdquo; <span class="meta-nav" aria-hidden="true">&rarr;</span>', 'simple-grey' ), simple_grey_basic_allowed_html() ),
 					get_the_title()
 				)
 			);

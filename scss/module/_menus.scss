@@ -21,6 +21,11 @@
       color: $col-focus-menu-text;
       background: $col-focus-menu-bg;
     }
+
+    &:focus-visible {
+      outline: 2px solid $col-menu-text;
+      outline-offset: 0;
+    }
   }
 
   // Layout wrapper from our custom Walker class

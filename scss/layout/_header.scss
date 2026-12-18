@@ -19,7 +19,7 @@
 
     &:focus-visible {
       color: $col-masthead-hover;
-      outline-color: $col-focus-border;
+      outline-color: $col-masthead-hover;
       outline-width: 2px;
     }
   }
@@ -31,6 +31,9 @@
     button {
       @include button;
       font-weight: 600;
+      &:focus-visible {
+        outline-color: $col-masthead-hover;
+      }
 
       i {
         margin-right: 0.75em;

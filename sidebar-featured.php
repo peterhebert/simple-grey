@@ -9,6 +9,6 @@ if ( ! is_active_sidebar( 'sidebar-featured' ) ) {
 	return;
 }
 ?>
-<section id="featured" class="widget-area" role="complementary">
+<aside id="featured" class="widget-area" aria-label="<?php echo esc_attr__( 'Featured', 'simple-grey' ); ?>">
 	<div class="sidebar-inner"><?php dynamic_sidebar( 'sidebar-featured' ); ?></div>
-</section><!-- #featured -->
+</aside><!-- #featured -->

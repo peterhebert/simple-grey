@@ -7,7 +7,7 @@
 
 get_header(); ?>
 
-	<main id="main" role="main" aria-label="<?php echo esc_attr__( 'Main Content', 'simple-grey' ); ?>">
+	<main id="main">
 
 			<section class="error-404 not-found">
 				<header class="page-header">
@@ -43,7 +43,7 @@ get_header(); ?>
 					<?php
 						/* translators: %1$s: smiley */
 						$archive_content = '<p>' . sprintf( __( 'Try looking in the monthly archives. %1$s', 'simple-grey' ), convert_smilies( ':)' ) ) . '</p>';
-						the_widget( 'WP_Widget_Archives', 'dropdown=1', "after_title=</h2>$archive_content" );
+						the_widget( 'WP_Widget_Archives', 'dropdown=0', "after_title=</h2>$archive_content" );
 					?>
 
 					<?php the_widget( 'WP_Widget_Tag_Cloud' ); ?>

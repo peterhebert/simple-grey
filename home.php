@@ -13,11 +13,11 @@
 
 get_header(); ?>
 
-	<main id="main" aria-label="<?php echo esc_attr__( 'Content', 'simple-grey' ); ?>">
+	<main id="main">
 		<?php if ( get_option( 'show_on_front' ) === 'page' ) : ?>
 		<h1 class="page-title"><?php single_post_title(); ?></h1>
 		<?php else : ?>
-			<div class="page-title"><?php echo esc_html__( 'Latest Posts', 'simple-grey' ); ?></div>
+			<h1 class="page-title"><?php echo esc_html__( 'Latest Posts', 'simple-grey' ); ?></h1>
 		<?php endif; ?>
 
 		<?php if ( have_posts() ) : ?>

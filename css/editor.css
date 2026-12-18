@@ -625,6 +625,34 @@ a:active {
   color: #660000;
 }
 
+.entry-content a:not(.wp-block-button__link):not(.wp-element-button),
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button),
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button),
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button),
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button),
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button),
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button),
+.widget p a:not(.wp-block-button__link):not(.wp-element-button) {
+  text-decoration: underline;
+}
+.entry-content a:not(.wp-block-button__link):not(.wp-element-button):hover, .entry-content a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.widget p a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.widget p a:not(.wp-block-button__link):not(.wp-element-button):focus-visible {
+  text-decoration: none;
+}
+
 /* Fluid images and rich media */
 img,
 object,
