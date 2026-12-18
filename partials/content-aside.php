@@ -9,7 +9,7 @@
 <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
 <?php if ( has_post_thumbnail() ) : ?>
 	<div class="post-thumbnail">
-		<a href="<?php the_post_thumbnail_url( 'full' ); ?>"><?php the_post_thumbnail( 'large' ); ?></a>
+		<a href="<?php the_post_thumbnail_url( 'full' ); ?>"><?php the_post_thumbnail( 'large' ); ?><span class="screen-reader-text"><?php esc_html_e( 'View full-size image', 'simple-grey' ); ?></span></a>
 	</div><!-- .post-thumbnail -->
 <?php endif; ?>
 

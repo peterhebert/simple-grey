@@ -1,4 +1,4 @@
-@mixin bordered ($width: $bdr-width, $style: solid, $col: $col-border) {
+@mixin bordered ($width: 1px, $style: solid, $col: $col-border) {
   border: $width $style $col;
 }
 

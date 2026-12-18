@@ -13,7 +13,7 @@
 
 get_header(); ?>
 
-	<main id="main" aria-label="<?php echo esc_attr__( 'Content', 'simple-grey' ); ?>">
+	<main id="main">
 		<?php if ( have_posts() ) : ?>
 			<?php /* Start the Loop */ ?>
 			<?php

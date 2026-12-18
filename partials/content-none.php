@@ -12,7 +12,7 @@ $basic_allowed = simple_grey_basic_allowed_html();
 ?>
 <section class="no-results not-found">
 	<header class="no-results-header">
-		<h3 class="no-results-title"><?php echo esc_html__( 'Nothing Found', 'simple-grey' ); ?></h3>
+		<h2 class="no-results-title"><?php echo esc_html__( 'Nothing Found', 'simple-grey' ); ?></h2>
 	</header><!-- .page-header -->
 
 	<div class="page-content">

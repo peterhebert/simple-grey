@@ -14,7 +14,7 @@ legend {
     width: 100%;
     @include baseline-size(1.5);
     line-height: inherit;
-    color: $col-border;
+    color: $col-txt;
 }
 
 label {
@@ -99,7 +99,7 @@ output {
     width: 100%;
     font-size: 100%;
     padding: .375em .5em;
-    @include bordered (.0625em);
+    @include bordered (.0625em, solid, $col-input-border);
     border-radius: .25em;
     color: $col-txt; // vertical-align: middle;
     background-color: $col-bg;

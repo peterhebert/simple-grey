@@ -59,7 +59,8 @@ $col-button-bg-hover: $gray-200;
 $col-button-txt: $gray-800;
 $col-button-bg-active: adjust-hue($col-button-bg, 180);
 $col-button-txt-active: adjust-hue($col-button-txt, 180);
-$col-button-border: $gray-400;
+$col-button-border: $gray-500;
+$button-border-width: 1px;
 $col-pagination-bg: $white;
 $col-pagination-txt: $gray-800;
 $col-pagination-bg-hover: $gray-200;
@@ -68,6 +69,7 @@ $col-pagination-bg-active: $gray-700;
 $col-pagination-txt-active: $gray-200;
 $col-social-icons: $gray-800;
 $input-bg: $white;
+$col-input-border: $gray-500;
 $input-color: $gray-600;
 $col-placeholder: $gray-500;
 

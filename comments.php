@@ -38,10 +38,9 @@ if ( post_password_required() ) {
 		// are there comments to navigate through?
 		if ( 1 < get_comment_pages_count() && get_option( 'page_comments' ) ) :
 			?>
-		<nav id="comment-nav-above" class="comment-navigation" role="navigation">
-			<h1 class="screen-reader-text"><?php echo esc_html__( 'Comment navigation', 'simple-grey' ); ?></h1>
-			<div class="nav-previous"><?php previous_comments_link( __( '&larr; Older Comments', 'simple-grey' ) ); ?></div>
-			<div class="nav-next"><?php next_comments_link( __( 'Newer Comments &rarr;', 'simple-grey' ) ); ?></div>
+		<nav id="comment-nav-above" class="comment-navigation" aria-label="<?php echo esc_attr__( 'Comment pages, top', 'simple-grey' ); ?>">
+			<div class="nav-previous"><?php previous_comments_link( '<span aria-hidden="true">&larr;</span> ' . __( 'Older Comments', 'simple-grey' ) ); ?></div>
+			<div class="nav-next"><?php next_comments_link( __( 'Newer Comments', 'simple-grey' ) . ' <span aria-hidden="true">&rarr;</span>' ); ?></div>
 		</nav><!-- #comment-nav-above -->
 		<?php endif; // check for comment navigation. ?>
 		<ol class="comment-list">
@@ -58,10 +57,9 @@ if ( post_password_required() ) {
 		// are there comments to navigate through.
 		if ( get_comment_pages_count() > 1 && get_option( 'page_comments' ) ) :
 			?>
-		<nav id="comment-nav-below" class="comment-navigation" role="navigation">
-			<h1 class="screen-reader-text"><?php echo esc_html__( 'Comment navigation', 'simple-grey' ); ?></h1>
-			<div class="nav-previous"><?php previous_comments_link( __( '&larr; Older Comments', 'simple-grey' ) ); ?></div>
-			<div class="nav-next"><?php next_comments_link( __( 'Newer Comments &rarr;', 'simple-grey' ) ); ?></div>
+		<nav id="comment-nav-below" class="comment-navigation" aria-label="<?php echo esc_attr__( 'Comment pages, bottom', 'simple-grey' ); ?>">
+			<div class="nav-previous"><?php previous_comments_link( '<span aria-hidden="true">&larr;</span> ' . __( 'Older Comments', 'simple-grey' ) ); ?></div>
+			<div class="nav-next"><?php next_comments_link( __( 'Newer Comments', 'simple-grey' ) . ' <span aria-hidden="true">&rarr;</span>' ); ?></div>
 		</nav><!-- #comment-nav-below -->
 		<?php endif; // check for comment navigation. ?>
 

@@ -626,6 +626,34 @@ a:active {
   color: #660000;
 }
 
+.entry-content a:not(.wp-block-button__link):not(.wp-element-button),
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button),
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button),
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button),
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button),
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button),
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button),
+.widget p a:not(.wp-block-button__link):not(.wp-element-button) {
+  text-decoration: underline;
+}
+.entry-content a:not(.wp-block-button__link):not(.wp-element-button):hover, .entry-content a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.entry-summary a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.comment-content a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.archive-description a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.textwidget a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.footer-text a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.page-content p a:not(.wp-block-button__link):not(.wp-element-button):focus-visible,
+.widget p a:not(.wp-block-button__link):not(.wp-element-button):hover,
+.widget p a:not(.wp-block-button__link):not(.wp-element-button):focus-visible {
+  text-decoration: none;
+}
+
 /* Fluid images and rich media */
 img,
 object,
@@ -663,7 +691,7 @@ legend {
   line-height: 1em;
   margin: 0 0 1em;
   line-height: inherit;
-  color: #cccccc;
+  color: #000;
 }
 
 label {
@@ -742,7 +770,7 @@ input[type=color] {
   width: 100%;
   font-size: 100%;
   padding: 0.375em 0.5em;
-  border: 0.0625em solid #cccccc;
+  border: 0.0625em solid #666666;
   border-radius: 0.25em;
   color: #000;
   background-color: #fff;
@@ -925,7 +953,7 @@ input[type=submit] {
   border-radius: 0.25em;
   background-color: #ededed;
   color: #333333;
-  border: 0.0625 solid #999999;
+  border: 1px solid #666666;
 }
 button:hover, button:focus,
 input[type=submit]:hover,
@@ -1134,7 +1162,7 @@ input[type=submit]:focus-visible:valid {
 }
 .site-header a:focus-visible {
   color: #ffcc00;
-  outline-color: #666666;
+  outline-color: #ffcc00;
   outline-width: 2px;
 }
 .site-header .menu-toggle {
@@ -1155,7 +1183,7 @@ input[type=submit]:focus-visible:valid {
   border-radius: 0.25em;
   background-color: #ededed;
   color: #333333;
-  border: 0.0625 solid #999999;
+  border: 1px solid #666666;
   font-weight: 600;
 }
 .site-header .menu-toggle button:hover, .site-header .menu-toggle button:focus {
@@ -1180,6 +1208,9 @@ input[type=submit]:focus-visible:valid {
   cursor: not-allowed;
   pointer-events: none;
   opacity: 0.65;
+}
+.site-header .menu-toggle button:focus-visible {
+  outline-color: #ffcc00;
 }
 .site-header .menu-toggle button i {
   margin-right: 0.75em;
@@ -1396,6 +1427,10 @@ body {
 .main-navigation a:hover, .main-navigation a:focus {
   color: whitesmoke;
   background: #212121;
+}
+.main-navigation a:focus-visible {
+  outline: 2px solid #212121;
+  outline-offset: 0;
 }
 .main-navigation .menu-item-link-wrapper {
   display: flex;
@@ -1741,7 +1776,7 @@ body {
   border-radius: 0.25em;
   background-color: #ededed;
   color: #333333;
-  border: 0.0625 solid #999999;
+  border: 1px solid #666666;
   white-space: normal;
   text-decoration: none;
   text-align: inherit;

@@ -32,7 +32,7 @@ function simple_grey_main_menu() {
 		'theme_location'       => 'primary',
 		'container'            => 'nav',
 		'container_class'      => 'row',
-		'container_aria_label' => __( 'Primary navigation', 'simple-grey' ),
+		'container_aria_label' => __( 'Primary', 'simple-grey' ),
 		'walker'               => new Aria_Walker_Nav_Menu(),
 		'items_wrap'           => '<ul id="%1$s" class="%2$s">%3$s</ul>',
 		'menu_class'           => 'nav-menu ' . $navigation_style,

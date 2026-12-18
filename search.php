@@ -7,18 +7,18 @@
 
 get_header(); ?>
 
-		<main id="main" role="main" aria-label="<?php echo esc_attr__( 'Main Content', 'simple-grey' ); ?>">
-
-		<?php if ( have_posts() ) : ?>
+		<main id="main">
 
 			<header class="page-header">
 				<h1 class="page-title">
 				<?php
 				// translators: search terms entered.
-				printf( esc_html__( 'Search Results for: %s', 'simple-grey' ), '<span>' . get_search_query() . '</span>' );
+				printf( esc_html__( 'Search Results for: %s', 'simple-grey' ), '<span>' . esc_html( get_search_query( false ) ) . '</span>' );
 				?>
 				</h1>
 			</header><!-- .page-header -->
+
+		<?php if ( have_posts() ) : ?>
 
 			<?php /* Start the Loop */ ?>
 			<?php
@@ -37,7 +37,7 @@ get_header(); ?>
 
 			<?php endwhile; ?>
 
-			<?php the_post_navigation(); ?>
+			<?php the_posts_pagination(); ?>
 
 		<?php else : ?>
 

@@ -100,7 +100,12 @@ add_filter( 'get_the_excerpt', 'simple_grey_trim_excerpt' );
  */
 function simple_grey_excerpt_more( string $more ) {
 
-	$more = '&hellip; <a class="read-more" href="' . get_permalink( get_the_ID() ) . '">' . __( 'Read More', 'simple-grey' ) . '</a>';
+	$more = sprintf(
+		'&hellip; <a class="read-more" href="%1$s">%2$s<span class="screen-reader-text">: %3$s</span></a>',
+		esc_url( get_permalink( get_the_ID() ) ),
+		esc_html__( 'Read More', 'simple-grey' ),
+		esc_html( get_the_title() )
+	);
 
 	return $more;
 }
@@ -172,7 +177,8 @@ function simple_grey_basic_allowed_html() {
 			'title' => array(),
 		),
 		'span'       => array(
-			'class' => array(),
+			'aria-hidden' => array(),
+			'class'       => array(),
 			'title' => array(),
 			'style' => array(),
 		),

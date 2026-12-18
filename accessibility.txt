@@ -1,48 +1,46 @@
-# Accessibility Profile
+=== Accessibility Statement ===
 
-Theme Name: Simple Grey
-Theme URI: https://github.com/peterhebert/simple-grey
-Author: Peter Hebert
-Author URI: https://peterhebert.com/
-Version: 2.0.0
-Last Reviewed: 2026-08-12
+Simple Grey is designed and developed to meet the WordPress accessibility-ready theme requirements and to conform to WCAG 2.1 level AA. Accessibility is checked with every release, and reported barriers are treated as bugs to be fixed.
 
-## Audit Status
+== Quick Information ==
 
-Status: Self-Audited
-Guidelines: WCAG 2.1 AA
-Report URL: https://example.com
+Accessibility audit completed: Yes
+Most recent audit date: 2026-08-12
+Tested to standard and conformance level: WCAG 2.1 AA (supports)
+Audited by: [Peter Hebert](https://peterhebert.com/)
 
-## Testing Methodology
+== Testing Tools and Methodology ==
 
-The theme has been tested using the following methodologies to ensure full compliance:
-* Manual keyboard navigation testing using Tab, Shift+Tab, and Enter keys.
-* Screen reader testing performed via NVDA on Windows and VoiceOver on macOS.
-* Automated evaluations completed using axe DevTools and WAVE evaluation tools.
-* Color contrast verification checking that all background/foreground text ratios hit a minimum of 4.5:1.
+The theme was self-audited by its author using the following methods:
 
-## Screen Reader Text Class
+* Manual keyboard navigation testing using the Tab, Shift+Tab and Enter keys.
+* Screen reader testing with NVDA on Windows and VoiceOver on macOS.
+* Automated evaluation with axe DevTools and WAVE.
+* Color contrast verification, checking that all text and background combinations meet a minimum ratio of 4.5:1.
 
-Class: .screen-reader-text
+Changes to templates, styles and scripts are re-tested with keyboard navigation and automated tools before each release.
 
-The theme utilizes the standard WordPress `.screen-reader-text` class to visually hide helper content while keeping it completely accessible to screen reader users.
+== Screen Reader Text Class ==
 
-## Accessibility Features
+.screen-reader-text
 
-The theme natively integrates the following accessibility features:
-* Skip-to-content links positioned at the absolute top of the page architecture.
-* Full keyboard navigation support featuring highly visible `:focus` indicator states.
-* Semantic HTML5 landmark structure including main, header, footer, nav, and aside.
-* Properly nested heading hierarchy restriction ensuring only one H1 tag per page view.
-* Explicit ARIA labels, roles, and states integrated into mobile dropdown navigation menus.
-* Underlined links inside general text bodies to distinguish them without relying on color.
-* Enable a disclosure menu pattern in theme customizer settings. Inspired by the [W3C Disclosure Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/) pattern example.
+== Accessibility Features ==
 
-## Reporting Issues
+* Skip to content link as the first focusable element on the page.
+* Full keyboard navigation support with highly visible focus indicators.
+* Semantic HTML5 landmark structure, including main, header, footer, nav and aside.
+* Properly nested heading hierarchy, with only one H1 per page view.
+* ARIA labels, roles and states on the mobile and drop-down navigation menus.
+* Underlined links in body text, so links are not distinguished by color alone.
+* An optional disclosure menu pattern for the primary navigation, enabled in the Customizer, based on the [W3C Disclosure Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/) example.
 
-If you identify an accessibility barrier or bug within this theme, please report it:
-* Contact Page: https://peterhebert.com/en/contact
-* Issue Tracker: https://github.com/peterhebert/simple-grey/issues
+== Accessibility Help Contact ==
+
+[Contact page](https://peterhebert.com/en/contact)
+
+== Where to Report Issues ==
+
+* [GitHub issue tracker](https://github.com/peterhebert/simple-grey/issues)
 * Email: peter@peterhebert.com
 
-We strive to review and acknowledge all submitted accessibility issues within 2 weeks. This is a free theme and I do the best I can, but no guarantees on response time for accessibility fixes.
+I aim to acknowledge reported accessibility issues within 2 weeks. This is a free theme maintained in my spare time, so I cannot guarantee how long a fix will take.
